@@ -1,0 +1,139 @@
+{
+  "FormatVersion": 1,
+  "Root": ".",
+  "Policy": "Only two allowlisted catalog models and matching previews ship in Git; other entries document local versions.",
+  "Assets": [
+    {
+      "Model": "Nature_Assets",
+      "Location": "02_Assets/Nature_Assets.blend",
+      "Version": "unsuffixed-baseline",
+      "Role": "Retained canonical baseline; not latest by filename alone",
+      "Purpose": "Preserve provenance, baseline or evidence; not automatic promotion",
+      "Generator": "Unknown legacy producer; not inferred",
+      "Preview": null,
+      "PreviewAssociation": "No known preview",
+      "Bytes": 97408,
+      "SHA256": "BEF1B9946443C0261EFE087417237C4B16DA1F829837AFA564DF1DA80F628636"
+    },
+    {
+      "Model": "Shrub_Japanese_01",
+      "Location": "02_Assets/Shrub_Japanese_01__catalog_0df32d1d5a23.blend",
+      "Version": "catalog_0df32d1d5a23",
+      "Role": "Recommended catalog",
+      "Purpose": "Preferred portable scene/browsing asset",
+      "Generator": "01_Scripts/create_shrub_japanese_01.py; 01_Scripts/upgrade_shrub_geometry_nodes.py",
+      "Preview": "04_Renders/Shrubs/Shrub_Japanese_01__validated_6a4ca3df31c1.png",
+      "PreviewAssociation": "Mapped validated preview",
+      "Bytes": 1663298,
+      "SHA256": "07CC4878420754F3EC8611530B7BE88AEEDA5BFCECA5C3158DB3382CF07C223A"
+    },
+    {
+      "Model": "Shrub_Japanese_01",
+      "Location": "02_Assets/Shrub_Japanese_01__validated_0df32d1d5a23.blend",
+      "Version": "validated_0df32d1d5a23",
+      "Role": "Exact validated output",
+      "Purpose": "Preserve provenance, baseline or evidence; not automatic promotion",
+      "Generator": "01_Scripts/create_shrub_japanese_01.py; 01_Scripts/upgrade_shrub_geometry_nodes.py",
+      "Preview": "04_Renders/Shrubs/Shrub_Japanese_01__validated_6a4ca3df31c1.png",
+      "PreviewAssociation": "Mapped validated preview",
+      "Bytes": 1663302,
+      "SHA256": "0DF32D1D5A23A10379B8E29E9CB8522E5B57CC73F39A681810024F3C09E9DADC"
+    },
+    {
+      "Model": "Shrub_Japanese_01",
+      "Location": "02_Assets/Shrub_Japanese_01.blend",
+      "Version": "unsuffixed-baseline",
+      "Role": "Retained canonical baseline; not latest by filename alone",
+      "Purpose": "Preserve provenance, baseline or evidence; not automatic promotion",
+      "Generator": "01_Scripts/create_shrub_japanese_01.py; 01_Scripts/upgrade_shrub_geometry_nodes.py",
+      "Preview": "04_Renders/Shrubs/Shrub_Japanese_01.png",
+      "PreviewAssociation": "Related asset reference preview; not proof of identical historical geometry",
+      "Bytes": 1664793,
+      "SHA256": "BDF33AD41D97A4BF9661FDEA4BEADD392E73DE0AAA64C148F97D0A156788E07A"
+    },
+    {
+      "Model": "Tree_Japanese_01",
+      "Location": "02_Assets/Tree_Japanese_01__0f5a04d36ca4.blend",
+      "Version": "0f5a04d36ca4",
+      "Role": "Preserved historical/content variant",
+      "Purpose": "Preserve provenance, baseline or evidence; not automatic promotion",
+      "Generator": "01_Scripts/create_tree_japanese_01.py",
+      "Preview": "04_Renders/Trees/Tree_Japanese_01_diagnostic_20261126_213855.png",
+      "PreviewAssociation": "Related asset reference preview; not proof of identical historical geometry",
+      "Bytes": 7449557,
+      "SHA256": "0F5A04D36CA472E8C2A545B44553C3C9560D0AD559DDD6E3DEA62A45AA4E8C6E"
+    },
+    {
+      "Model": "Tree_Japanese_01",
+      "Location": "02_Assets/Tree_Japanese_01__catalog_9f883833bc0b.blend",
+      "Version": "catalog_9f883833bc0b",
+      "Role": "Recommended catalog",
+      "Purpose": "Preferred portable scene/browsing asset",
+      "Generator": "01_Scripts/create_tree_japanese_01.py",
+      "Preview": "04_Renders/Trees/Tree_Japanese_01__validated_734ebbd9a0af.png",
+      "PreviewAssociation": "Mapped validated preview",
+      "Bytes": 7436533,
+      "SHA256": "602A2E9203F20EA72DC2110D58FB569AFFA216868D0240D1EAD8EFD91AD02EF7"
+    },
+    {
+      "Model": "Tree_Japanese_01",
+      "Location": "02_Assets/Tree_Japanese_01__validated_9f883833bc0b.blend",
+      "Version": "validated_9f883833bc0b",
+      "Role": "Exact validated output",
+      "Purpose": "Preserve provenance, baseline or evidence; not automatic promotion",
+      "Generator": "01_Scripts/create_tree_japanese_01.py",
+      "Preview": "04_Renders/Trees/Tree_Japanese_01__validated_734ebbd9a0af.png",
+      "PreviewAssociation": "Mapped validated preview",
+      "Bytes": 7440071,
+      "SHA256": "9F883833BC0BD6FBC11825A0B2ED9026C30E8BCA0C5A036B467BAAD39B286AA5"
+    },
+    {
+      "Model": "Tree_Japanese_01",
+      "Location": "02_Assets/Tree_Japanese_01.blend",
+      "Version": "unsuffixed-baseline",
+      "Role": "Retained canonical baseline; not latest by filename alone",
+      "Purpose": "Preserve provenance, baseline or evidence; not automatic promotion",
+      "Generator": "01_Scripts/create_tree_japanese_01.py",
+      "Preview": "04_Renders/Trees/Tree_Japanese_01_diagnostic_20261126_213855.png",
+      "PreviewAssociation": "Related asset reference preview; not proof of identical historical geometry",
+      "Bytes": 7441612,
+      "SHA256": "323013AE149F692CA4496E8D555687C529F3C26E9DCFDA33BA37C54611E107FB"
+    },
+    {
+      "Model": "Nature_Assets",
+      "Location": "output/Nature_Assets.blend",
+      "Version": "unsuffixed-baseline",
+      "Role": "Legacy compatibility original",
+      "Purpose": "Preserve provenance, baseline or evidence; not automatic promotion",
+      "Generator": "Unknown legacy producer; not inferred",
+      "Preview": null,
+      "PreviewAssociation": "No known preview",
+      "Bytes": 97408,
+      "SHA256": "BEF1B9946443C0261EFE087417237C4B16DA1F829837AFA564DF1DA80F628636"
+    },
+    {
+      "Model": "Shrub_Japanese_01",
+      "Location": "output/Shrub_Japanese_01.blend",
+      "Version": "unsuffixed-baseline",
+      "Role": "Legacy compatibility original",
+      "Purpose": "Preserve provenance, baseline or evidence; not automatic promotion",
+      "Generator": "01_Scripts/create_shrub_japanese_01.py; 01_Scripts/upgrade_shrub_geometry_nodes.py",
+      "Preview": "04_Renders/Shrubs/Shrub_Japanese_01.png",
+      "PreviewAssociation": "Related asset reference preview; not proof of identical historical geometry",
+      "Bytes": 1664793,
+      "SHA256": "BDF33AD41D97A4BF9661FDEA4BEADD392E73DE0AAA64C148F97D0A156788E07A"
+    },
+    {
+      "Model": "Tree_Japanese_01",
+      "Location": "output/Tree_Japanese_01.blend",
+      "Version": "unsuffixed-baseline",
+      "Role": "Legacy compatibility original",
+      "Purpose": "Preserve provenance, baseline or evidence; not automatic promotion",
+      "Generator": "01_Scripts/create_tree_japanese_01.py",
+      "Preview": "04_Renders/Trees/Tree_Japanese_01_diagnostic_20261126_213855.png",
+      "PreviewAssociation": "Related asset reference preview; not proof of identical historical geometry",
+      "Bytes": 7449557,
+      "SHA256": "0F5A04D36CA472E8C2A545B44553C3C9560D0AD559DDD6E3DEA62A45AA4E8C6E"
+    }
+  ]
+}

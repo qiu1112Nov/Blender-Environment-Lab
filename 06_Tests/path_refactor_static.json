@@ -1,0 +1,18 @@
+{
+  "create_tree_japanese_01.py": {
+    "syntax": "OK",
+    "function_bodies_unchanged": true
+  },
+  "create_shrub_japanese_01.py": {
+    "syntax": "OK",
+    "function_bodies_unchanged": true
+  },
+  "upgrade_shrub_geometry_nodes.py": {
+    "syntax": "OK",
+    "function_bodies_unchanged": true
+  },
+  "verify_shrub_geometry_nodes.py": {
+    "syntax": "OK",
+    "function_bodies_unchanged": true
+  }
+}

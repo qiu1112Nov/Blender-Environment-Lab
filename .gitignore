@@ -1,0 +1,42 @@
+__pycache__/
+*.py[cod]
+*.blend1
+*.blend2
+# Explicit curated release; retained generated/history variants stay local.
+/02_Assets/*
+!/02_Assets/Tree_Japanese_01__catalog_9f883833bc0b.blend
+!/02_Assets/Shrub_Japanese_01__catalog_0df32d1d5a23.blend
+/04_Renders/*
+!/04_Renders/Trees/
+!/04_Renders/Shrubs/
+/04_Renders/Trees/*
+/04_Renders/Shrubs/*
+!/04_Renders/Trees/Tree_Japanese_01__validated_734ebbd9a0af.png
+!/04_Renders/Shrubs/Shrub_Japanese_01__validated_6a4ca3df31c1.png
+08_Backups/
+output/
+06_Tests/accept_*/
+06_Tests/thumbnail_probe_*/
+# Local editor/OS transient files only; keep asset indexes and test evidence tracked.
+.DS_Store
+Thumbs.db
+*.tmp
+# Local diagnostics may include usernames and absolute paths; keep originals.
+/06_Tests/*.log
+/06_Tests/actual_run_*.json
+/06_Tests/path_refactor_results.json
+/06_Tests/*.local.json
+/07_Documentation/asset_index.json
+/07_Documentation/asset_index.md
+/07_Documentation/closing_inventory_*.md
+/07_Documentation/engineering_acceptance_*.md
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+.aws/
+.codex/
+.vscode/
